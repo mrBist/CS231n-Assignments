@@ -1,0 +1,9 @@
+numpy
+scipy
+matplotlib
+jupyter
+Pillow
+imageio
+Cython
+h5py
+setuptools

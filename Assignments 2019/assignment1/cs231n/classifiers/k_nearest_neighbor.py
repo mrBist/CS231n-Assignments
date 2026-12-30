@@ -1,7 +1,5 @@
-from builtins import range
-from builtins import object
 import numpy as np
-from past.builtins import xrange
+xrange = range
 
 
 class KNearestNeighbor(object):
